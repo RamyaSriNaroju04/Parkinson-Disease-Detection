@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Parkinson Spiral Detection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 Parkinson’s Spiral Detection</h1>
+      <p>Upload a spiral drawing to detect Parkinson’s risk using deep learning.</p>
+    </header>
+
+    <div class="upload-area">
+      <input type="file" id="imageInput" accept="image/*" />
+      <label for="imageInput" class="upload-label">
+        🖼️ Choose spiral drawing
+      </label>
+      <div class="preview-container">
+        <img id="preview" alt="Spiral preview" />
+      </div>
+    </div>
+
+    <button id="predictButton" disabled>Analyze Spiral</button>
+
+    <div id="result" class="result-card">
+      <h3>📊 Result</h3>
+      <div id="predictionText">Upload a spiral drawing to see the prediction.</div>
+      <div id="confidenceText"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
